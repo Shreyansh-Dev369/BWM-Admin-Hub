@@ -1,0 +1,10 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="90" cy="90" r="90" fill="#ffffff"/>
+  <circle cx="90" cy="90" r="80" fill="#10B981"/>
+  <!-- Stylized recycle loops in white -->
+  <path d="M90 40C62.3858 40 40 62.3858 40 90C40 100.913 43.4866 111.01 49.426 119.263L63.5681 105.121C61.2982 100.643 60 95.5342 60 90C60 73.4315 73.4315 60 90 60V80L120 50L90 20V40Z" fill="#ffffff"/>
+  <path d="M90 140V120L60 150L90 180V160C117.614 160 140 137.614 140 110C140 99.087 136.513 88.9897 130.574 80.7371L116.432 94.8792C118.702 99.3571 120 104.466 120 110C120 126.569 106.569 140 90 140Z" fill="#2563EB"/>
+  <!-- Text BWM in the middle -->
+  <rect x="55" y="75" width="70" height="30" rx="6" fill="#ffffff"/>
+  <text x="90" y="96" fill="#1e293b" font-family="'Inter', -apple-system, sans-serif" font-size="16" font-weight="900" text-anchor="middle">BWM</text>
+</svg>

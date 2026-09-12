@@ -1,0 +1,95 @@
+import { Transaction } from '../types';
+
+export const mockTransactions: Transaction[] = [
+  {
+    id: 'TRX-6001',
+    transactionId: 'TXN-2026-8801',
+    customerId: 'CUST-B2B-101',
+    customerName: 'Infosys BPM Campus',
+    vendorId: 'V-2001',
+    vendorName: 'Apex E-Waste Recyclers Pvt Ltd',
+    amount: 47200,
+    paymentMethod: 'bank',
+    paymentModeCategory: 'Online',
+    status: 'success',
+    commission: 2360,
+    invoiceStatus: 'generated',
+    date: '2026-08-24T15:30:00.000Z'
+  },
+  {
+    id: 'TRX-6002',
+    transactionId: 'TXN-2026-8802',
+    customerId: 'CUST-B2B-102',
+    customerName: 'Tata Motors Assembly Unit 4',
+    vendorId: 'V-2002',
+    vendorName: 'GreenShield Polymer Scrap Co',
+    amount: 78000,
+    paymentMethod: 'UPI',
+    paymentModeCategory: 'Online',
+    status: 'pending',
+    commission: 3900,
+    invoiceStatus: 'pending',
+    date: '2026-08-25T11:00:00.000Z'
+  },
+  {
+    id: 'TRX-6003',
+    transactionId: 'TXN-2026-8803',
+    customerId: 'CUST-B2C-201',
+    customerName: 'Rajesh Kumar',
+    vendorId: 'V-2003',
+    vendorName: 'Metro Scrap Pickups & Sons',
+    amount: 1350,
+    paymentMethod: 'cash',
+    paymentModeCategory: 'Cash',
+    status: 'success',
+    commission: 67.5,
+    invoiceStatus: 'generated',
+    date: '2026-08-23T12:00:00.000Z'
+  },
+  {
+    id: 'TRX-6004',
+    transactionId: 'TXN-2026-8804',
+    customerId: 'CUST-B2C-203',
+    customerName: 'Amit Patel',
+    vendorId: 'V-2003',
+    vendorName: 'Metro Scrap Pickups & Sons',
+    amount: 2850,
+    paymentMethod: 'wallet',
+    paymentModeCategory: 'Online',
+    status: 'success',
+    commission: 142.5,
+    invoiceStatus: 'generated',
+    date: '2026-08-22T17:15:00.000Z'
+  },
+  {
+    id: 'TRX-6005',
+    transactionId: 'TXN-2026-8805',
+    customerId: 'CUST-B2B-104',
+    customerName: 'Wipro Technologies SEZ',
+    vendorId: 'V-2005',
+    vendorName: 'Silicon City IT Asset Disposal',
+    amount: 98400,
+    paymentMethod: 'bank',
+    paymentModeCategory: 'Online',
+    status: 'success',
+    commission: 4920,
+    invoiceStatus: 'generated',
+    date: '2026-08-22T16:30:00.000Z'
+  },
+  {
+    id: 'TRX-6006',
+    transactionId: 'TXN-2026-8806',
+    customerId: 'CUST-B2C-204',
+    customerName: 'Neha Singh',
+    vendorId: 'V-2004',
+    vendorName: 'RapidKabadi Doorstep Services',
+    amount: 850,
+    paymentMethod: 'cash',
+    paymentModeCategory: 'Cash',
+    status: 'failed',
+    commission: 0,
+    invoiceStatus: 'pending',
+    date: '2026-08-24T16:10:00.000Z'
+  }
+];
+

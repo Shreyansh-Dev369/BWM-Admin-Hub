@@ -1,0 +1,952 @@
+<<<<<<< HEAD
+Build a premium enterprise-grade "Material Intelligence Catalog" module for the BWM Admin Dashboard.
+
+This is NOT a simple CRUD table.
+
+Design it like a combination of Amazon Seller Dashboard, Shopify Product Management, Stripe Dashboard, and Linear.
+
+Technology Stack
+
+- Next.js 15 (App Router)
+- React
+- TypeScript
+- Tailwind CSS
+- Shadcn UI
+- Framer Motion
+- Lucide React
+- Recharts
+- Mock JSON Data
+
+Frontend only.
+
+No backend APIs.
+
+----------------------------------------------------
+
+PURPOSE
+
+----------------------------------------------------
+
+The Material Intelligence Catalog is the master inventory of every recyclable material managed by BWM.
+
+This module will later be used by:
+
+• Customer Portal
+• Vendor Portal
+• Admin Dashboard
+• AI Waste Classification
+• Price Prediction
+• Booking Module
+• Analytics
+
+----------------------------------------------------
+
+PAGE LAYOUT
+
+----------------------------------------------------
+
+Top Header
+
+Title
+
+Material Intelligence Catalog
+
+Subtitle
+
+Manage all recyclable materials, waste categories, pricing, AI recognition, and recycling information.
+
+Top Actions
+
+Search
+
+Advanced Filters
+
+Sort
+
+Import Materials
+
+Export
+
+Add Material
+
+----------------------------------------------------
+
+DASHBOARD SUMMARY
+
+----------------------------------------------------
+
+Top Cards
+
+Total Categories
+
+Total Materials
+
+AI Supported Materials
+
+Hazardous Materials
+
+Most Collected Material
+
+Highest Value Material
+
+Monthly Material Collection
+
+----------------------------------------------------
+
+SMART COLLECTIONS
+
+----------------------------------------------------
+
+Show interactive collection cards.
+
+🔥 Trending
+
+💰 High Value
+
+📈 Rising Prices
+
+♻ Most Recycled
+
+🤖 AI Detectable
+
+🏭 Industrial Waste
+
+🏠 Residential Waste
+
+⚠ Hazardous
+
+⭐ Frequently Collected
+
+🆕 Recently Added
+
+Clicking any collection filters the materials.
+
+----------------------------------------------------
+
+CATEGORY GRID
+
+----------------------------------------------------
+
+Display beautiful category cards.
+
+Each card includes
+
+Image
+
+Icon
+
+Category Name
+
+Number of Materials
+
+Description
+
+Hover Animation
+
+View Materials Button
+
+Categories
+
+Metals
+
+Plastics
+
+Paper
+
+Glass
+
+E-Waste
+
+Batteries
+
+Cable Scrap
+
+Rubber
+
+Wood
+
+Textile
+
+Construction Waste
+
+Hazardous Waste
+
+----------------------------------------------------
+
+MATERIAL GRID
+
+----------------------------------------------------
+
+Each material should appear as a premium product card.
+
+Include
+
+Material Image
+
+Material Name
+
+Category
+
+Subcategory
+
+Current Estimated Price
+
+Price Trend
+
+Demand Badge
+
+AI Detection Badge
+
+Recyclable Badge
+
+Environmental Score
+
+Favorite Button
+
+Quick View
+
+View Details
+
+Hover Animation
+
+----------------------------------------------------
+
+LEFT FILTER SIDEBAR
+
+----------------------------------------------------
+
+Material Category
+
+Subcategory
+
+Price Range
+
+Demand
+
+Recyclable
+
+Hazard Level
+
+AI Supported
+
+Industry
+
+Availability
+
+Material Grade
+
+Buttons
+
+Apply Filters
+
+Reset Filters
+
+----------------------------------------------------
+
+SEARCH EXPERIENCE
+
+----------------------------------------------------
+
+Search should work like Amazon.
+
+Suggestions
+
+Copper Wire
+
+PET Bottle
+
+Laptop
+
+Iron Scrap
+
+Lead Battery
+
+HDPE
+
+Steel
+
+Motherboard
+
+PVC
+
+----------------------------------------------------
+
+SORT
+
+----------------------------------------------------
+
+Newest
+
+Alphabetical
+
+Highest Price
+
+Lowest Price
+
+Most Recycled
+
+Most Popular
+
+Highest Demand
+
+----------------------------------------------------
+
+MATERIAL DETAIL DRAWER
+
+----------------------------------------------------
+
+Open as a right-side drawer.
+
+Include
+
+Large Image
+
+Material Description
+
+Category
+
+Subcategory
+
+Grade
+
+Estimated Market Price
+
+Price Trend Chart
+
+Demand
+
+Recyclability
+
+Hazard Level
+
+AI Recognition Supported
+
+Environmental Impact
+
+Carbon Savings
+
+Water Savings
+
+Energy Savings
+
+Industries Using This Material
+
+Common Products
+
+Related Materials
+
+Recycling Timeline
+
+Collection
+
+Sorting
+
+Cleaning
+
+Processing
+
+Recycling
+
+Reuse
+
+----------------------------------------------------
+
+ADMIN FEATURES
+
+----------------------------------------------------
+
+Add Material
+
+Edit Material
+
+Delete Material
+
+Archive Material
+
+Duplicate Material
+
+Manage Categories
+
+Upload Images
+
+Manage AI Labels
+
+Manage Synonyms
+
+Bulk Import CSV
+
+Bulk Export
+
+----------------------------------------------------
+
+MOCK DATA
+
+----------------------------------------------------
+
+Generate realistic data for 150+ materials.
+
+Include
+
+Metals
+
+Plastics
+
+Paper
+
+Glass
+
+E-Waste
+
+Batteries
+
+Cable Scrap
+
+Rubber
+
+Wood
+
+Construction Waste
+
+Hazardous Waste
+
+Each material should include
+
+Name
+
+Image
+
+Category
+
+Subcategory
+
+Grade
+
+Description
+
+Estimated Price
+
+Unit
+
+Demand
+
+Popularity
+
+AI Supported
+
+Recyclable Percentage
+
+Hazard Level
+
+Carbon Savings
+
+Monthly Collection
+
+Price Trend
+
+----------------------------------------------------
+
+UI REQUIREMENTS
+
+----------------------------------------------------
+
+Responsive Design
+
+Premium Cards
+
+Glassmorphism
+
+Rounded XL Corners
+
+Soft Shadows
+
+Dark & Light Mode
+
+Skeleton Loading
+
+Empty States
+
+Smooth Framer Motion Animations
+
+Reusable Components
+
+Professional Typography
+
+8px Spacing System
+
+=======
+Build a premium enterprise-grade "Material Intelligence Catalog" module for the BWM Admin Dashboard.
+
+This is NOT a simple CRUD table.
+
+Design it like a combination of Amazon Seller Dashboard, Shopify Product Management, Stripe Dashboard, and Linear.
+
+Technology Stack
+
+- Next.js 15 (App Router)
+- React
+- TypeScript
+- Tailwind CSS
+- Shadcn UI
+- Framer Motion
+- Lucide React
+- Recharts
+- Mock JSON Data
+
+Frontend only.
+
+No backend APIs.
+
+----------------------------------------------------
+
+PURPOSE
+
+----------------------------------------------------
+
+The Material Intelligence Catalog is the master inventory of every recyclable material managed by BWM.
+
+This module will later be used by:
+
+• Customer Portal
+• Vendor Portal
+• Admin Dashboard
+• AI Waste Classification
+• Price Prediction
+• Booking Module
+• Analytics
+
+----------------------------------------------------
+
+PAGE LAYOUT
+
+----------------------------------------------------
+
+Top Header
+
+Title
+
+Material Intelligence Catalog
+
+Subtitle
+
+Manage all recyclable materials, waste categories, pricing, AI recognition, and recycling information.
+
+Top Actions
+
+Search
+
+Advanced Filters
+
+Sort
+
+Import Materials
+
+Export
+
+Add Material
+
+----------------------------------------------------
+
+DASHBOARD SUMMARY
+
+----------------------------------------------------
+
+Top Cards
+
+Total Categories
+
+Total Materials
+
+AI Supported Materials
+
+Hazardous Materials
+
+Most Collected Material
+
+Highest Value Material
+
+Monthly Material Collection
+
+----------------------------------------------------
+
+SMART COLLECTIONS
+
+----------------------------------------------------
+
+Show interactive collection cards.
+
+🔥 Trending
+
+💰 High Value
+
+📈 Rising Prices
+
+♻ Most Recycled
+
+🤖 AI Detectable
+
+🏭 Industrial Waste
+
+🏠 Residential Waste
+
+⚠ Hazardous
+
+⭐ Frequently Collected
+
+🆕 Recently Added
+
+Clicking any collection filters the materials.
+
+----------------------------------------------------
+
+CATEGORY GRID
+
+----------------------------------------------------
+
+Display beautiful category cards.
+
+Each card includes
+
+Image
+
+Icon
+
+Category Name
+
+Number of Materials
+
+Description
+
+Hover Animation
+
+View Materials Button
+
+Categories
+
+Metals
+
+Plastics
+
+Paper
+
+Glass
+
+E-Waste
+
+Batteries
+
+Cable Scrap
+
+Rubber
+
+Wood
+
+Textile
+
+Construction Waste
+
+Hazardous Waste
+
+----------------------------------------------------
+
+MATERIAL GRID
+
+----------------------------------------------------
+
+Each material should appear as a premium product card.
+
+Include
+
+Material Image
+
+Material Name
+
+Category
+
+Subcategory
+
+Current Estimated Price
+
+Price Trend
+
+Demand Badge
+
+AI Detection Badge
+
+Recyclable Badge
+
+Environmental Score
+
+Favorite Button
+
+Quick View
+
+View Details
+
+Hover Animation
+
+----------------------------------------------------
+
+LEFT FILTER SIDEBAR
+
+----------------------------------------------------
+
+Material Category
+
+Subcategory
+
+Price Range
+
+Demand
+
+Recyclable
+
+Hazard Level
+
+AI Supported
+
+Industry
+
+Availability
+
+Material Grade
+
+Buttons
+
+Apply Filters
+
+Reset Filters
+
+----------------------------------------------------
+
+SEARCH EXPERIENCE
+
+----------------------------------------------------
+
+Search should work like Amazon.
+
+Suggestions
+
+Copper Wire
+
+PET Bottle
+
+Laptop
+
+Iron Scrap
+
+Lead Battery
+
+HDPE
+
+Steel
+
+Motherboard
+
+PVC
+
+----------------------------------------------------
+
+SORT
+
+----------------------------------------------------
+
+Newest
+
+Alphabetical
+
+Highest Price
+
+Lowest Price
+
+Most Recycled
+
+Most Popular
+
+Highest Demand
+
+----------------------------------------------------
+
+MATERIAL DETAIL DRAWER
+
+----------------------------------------------------
+
+Open as a right-side drawer.
+
+Include
+
+Large Image
+
+Material Description
+
+Category
+
+Subcategory
+
+Grade
+
+Estimated Market Price
+
+Price Trend Chart
+
+Demand
+
+Recyclability
+
+Hazard Level
+
+AI Recognition Supported
+
+Environmental Impact
+
+Carbon Savings
+
+Water Savings
+
+Energy Savings
+
+Industries Using This Material
+
+Common Products
+
+Related Materials
+
+Recycling Timeline
+
+Collection
+
+Sorting
+
+Cleaning
+
+Processing
+
+Recycling
+
+Reuse
+
+----------------------------------------------------
+
+ADMIN FEATURES
+
+----------------------------------------------------
+
+Add Material
+
+Edit Material
+
+Delete Material
+
+Archive Material
+
+Duplicate Material
+
+Manage Categories
+
+Upload Images
+
+Manage AI Labels
+
+Manage Synonyms
+
+Bulk Import CSV
+
+Bulk Export
+
+----------------------------------------------------
+
+MOCK DATA
+
+----------------------------------------------------
+
+Generate realistic data for 150+ materials.
+
+Include
+
+Metals
+
+Plastics
+
+Paper
+
+Glass
+
+E-Waste
+
+Batteries
+
+Cable Scrap
+
+Rubber
+
+Wood
+
+Construction Waste
+
+Hazardous Waste
+
+Each material should include
+
+Name
+
+Image
+
+Category
+
+Subcategory
+
+Grade
+
+Description
+
+Estimated Price
+
+Unit
+
+Demand
+
+Popularity
+
+AI Supported
+
+Recyclable Percentage
+
+Hazard Level
+
+Carbon Savings
+
+Monthly Collection
+
+Price Trend
+
+----------------------------------------------------
+
+UI REQUIREMENTS
+
+----------------------------------------------------
+
+Responsive Design
+
+Premium Cards
+
+Glassmorphism
+
+Rounded XL Corners
+
+Soft Shadows
+
+Dark & Light Mode
+
+Skeleton Loading
+
+Empty States
+
+Smooth Framer Motion Animations
+
+Reusable Components
+
+Professional Typography
+
+8px Spacing System
+
+>>>>>>> 0300954614d0be6d438e73994453ae0d98d85e49
+The page should feel like a premium enterprise product catalog rather than a simple admin CRUD page. It should be scalable, visually rich, and ready for future AI integration.

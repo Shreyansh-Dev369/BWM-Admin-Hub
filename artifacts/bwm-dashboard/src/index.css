@@ -1,0 +1,308 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-card-border: var(--card-border);
+
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover-border: var(--popover-border);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-border: var(--primary-border);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary-border: var(--secondary-border);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted-border: var(--muted-border);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent-border: var(--accent-border);
+
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-destructive-border: var(--destructive-border);
+
+  --color-chart-1: #4ade80;
+  --color-chart-2: #15803d;
+  --color-chart-3: #818cf8;
+  --color-chart-4: #d97706;
+  --color-chart-5: #ef4444;
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary-border: var(--sidebar-primary-border);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent-border: var(--sidebar-accent-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --font-sans: var(--app-font-sans);
+  --font-serif: var(--app-font-serif);
+  --font-mono: var(--app-font-mono);
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+}
+
+:root {
+  /* Neo-Tactile B2B Circular Economy (Eco-SaaS) Color Palette & UI Tokens */
+  --neo-ink: #152922;
+  --neo-border-color: #152922;
+  --neo-border: 1.5px solid #152922;
+  --neo-border-thick: 2px solid #152922;
+  --neo-shadow: 6px 6px 0 #152922;
+  --neo-shadow-sm: 3px 3px 0 #152922;
+  --neo-shadow-md: 4px 4px 0 #152922;
+
+  --neo-radius-lg: 18px;
+  --neo-radius-md: 14px;
+  --neo-radius-sm: 8px;
+  --neo-radius-pill: 999px;
+
+  /* Theme colors */
+  --background: #faf8f5;
+  --foreground: #152922;
+  --border: #152922;
+  
+  --card: #ffffff;
+  --card-foreground: #152922;
+  --card-border: #152922;
+  
+  --sidebar: #faf8f5;
+  --sidebar-foreground: #152922;
+  --sidebar-border: #152922;
+  --sidebar-primary: #4ade80;
+  --sidebar-primary-foreground: #152922;
+  --sidebar-accent: #f0fdf4;
+  --sidebar-accent-foreground: #152922;
+  --sidebar-ring: #4ade80;
+
+  --popover: #ffffff;
+  --popover-foreground: #152922;
+  --popover-border: #152922;
+
+  --primary: #4ade80;
+  --primary-foreground: #152922;
+  --secondary: #f0fdf4;
+  --secondary-foreground: #152922;
+  --muted: #f4f2ed;
+  --muted-foreground: #4a5d55;
+  --accent: #dcfce7;
+  --accent-foreground: #166534;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+
+  --input: #152922;
+  --ring: #4ade80;
+
+  --app-font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --app-font-serif: Georgia, serif;
+  --app-font-mono: 'JetBrains Mono', Menlo, monospace;
+  --radius: 14px;
+
+  --primary-border: #152922;
+  --secondary-border: #152922;
+  --muted-border: #152922;
+  --accent-border: #152922;
+  --destructive-border: #152922;
+}
+
+.dark {
+  --neo-ink: #ffffff;
+  --neo-border-color: #2a473c;
+  --neo-border: 1.5px solid #2a473c;
+  --neo-border-thick: 2px solid #4ade80;
+  --neo-shadow: 6px 6px 0 #000000;
+  --neo-shadow-sm: 3px 3px 0 #000000;
+  --neo-shadow-md: 4px 4px 0 #000000;
+
+  --background: #0f1814;
+  --foreground: #f0fdf4;
+  --border: #2a473c;
+
+  --card: #15241d;
+  --card-foreground: #f0fdf4;
+  --card-border: #2a473c;
+
+  --sidebar: #0f1814;
+  --sidebar-foreground: #f0fdf4;
+  --sidebar-border: #2a473c;
+  --sidebar-primary: #4ade80;
+  --sidebar-primary-foreground: #152922;
+  --sidebar-accent: #1c3329;
+  --sidebar-accent-foreground: #4ade80;
+  --sidebar-ring: #4ade80;
+
+  --popover: #15241d;
+  --popover-foreground: #f0fdf4;
+  --popover-border: #2a473c;
+
+  --primary: #4ade80;
+  --primary-foreground: #152922;
+  --secondary: #1c3329;
+  --secondary-foreground: #f0fdf4;
+  --muted: #1a2a23;
+  --muted-foreground: #94a3b8;
+  --accent: #166534;
+  --accent-foreground: #4ade80;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+
+  --input: #2a473c;
+  --ring: #4ade80;
+
+  --primary-border: #2a473c;
+  --secondary-border: #2a473c;
+  --muted-border: #2a473c;
+  --accent-border: #2a473c;
+  --destructive-border: #ef4444;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground selection:bg-[#4ade80] selection:text-[#152922];
+    background-color: var(--background);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    letter-spacing: -0.04em;
+  }
+}
+
+@layer utilities {
+  /* Neo-Tactile Component Styles */
+  .neo-card {
+    background-color: var(--card);
+    border: 1.5px solid var(--border);
+    box-shadow: 4px 4px 0 var(--border);
+    border-radius: var(--neo-radius-md);
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .neo-card:hover {
+    transform: translate(-1px, -1px);
+    box-shadow: 6px 6px 0 var(--border);
+  }
+
+  .neo-btn-mint {
+    background-color: #4ade80;
+    color: #152922;
+    font-weight: 800;
+    border: 2px solid #152922;
+    box-shadow: 4px 4px 0 #152922;
+    border-radius: var(--neo-radius-pill);
+    transition: all 0.15s ease;
+  }
+
+  .neo-btn-mint:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 #152922;
+  }
+
+  .neo-btn-mint:active {
+    transform: translate(0, 0);
+    box-shadow: 1px 1px 0 #152922;
+  }
+
+  .neo-btn {
+    background-color: #152922;
+    color: #ffffff;
+    font-weight: 700;
+    border: 1.5px solid #152922;
+    box-shadow: 3px 3px 0 #152922;
+    border-radius: var(--neo-radius-md);
+    transition: all 0.15s ease;
+  }
+
+  .dark .neo-btn {
+    background-color: #4ade80;
+    color: #152922;
+    border: 1.5px solid #4ade80;
+    box-shadow: 3px 3px 0 #000000;
+  }
+
+  .neo-btn:hover {
+    transform: translate(-1px, -1px);
+    box-shadow: 4px 4px 0 #152922;
+  }
+
+  .outline-pill {
+    border-radius: var(--neo-radius-pill);
+    border: 1.5px solid var(--border);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .outline-pill:hover {
+    transform: translateY(-2px);
+  }
+
+  .mint-pill {
+    background-color: #dcfce7;
+    color: #166534;
+    font-weight: 800;
+    border-radius: 6px;
+    border: 1px solid rgba(21, 41, 34, 0.2);
+    padding: 0.15rem 0.6rem;
+    font-size: 0.75rem;
+    display: inline-flex;
+    items-center: center;
+  }
+
+  .dark .mint-pill {
+    background-color: rgba(22, 101, 52, 0.3);
+    color: #4ade80;
+    border-color: rgba(74, 222, 128, 0.3);
+  }
+
+  .dark-badge {
+    background-color: #152922;
+    color: #4ade80;
+    font-weight: 900;
+    border-radius: 6px;
+    border: 1px solid rgba(74, 222, 128, 0.3);
+    padding: 0.15rem 0.6rem;
+    font-size: 0.75rem;
+    display: inline-flex;
+    items-center: center;
+  }
+
+  .eyebrow-tag {
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--foreground);
+    opacity: 0.8;
+  }
+
+  input[type='search']::-webkit-search-cancel-button {
+    @apply hidden;
+  }
+}
